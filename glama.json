@@ -1,0 +1,9 @@
+{
+  "model": "mcp",
+  "name": "regexlab",
+  "title": "RegexLab",
+  "description": "Interactive regex tester, explainer, cheat sheet, and saved patterns.",
+  "summary": "Test, explain, and save regex patterns.",
+  "category": "Developer Tools",
+  "url": "https://rumblingb.github.io/regexlab/"
+}

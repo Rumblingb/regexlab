@@ -1,0 +1,26 @@
+# RegexLab MCP Server
+# Smithery configuration for RegexLab MCP server
+
+schemaVersion: 1.0.0
+name: regexlab
+displayName: RegexLab
+description: Interactive regex tester, explainer, cheat sheet MCP server.
+repository: https://github.com/Rumblingb/regexlab
+keywords:
+  - regex
+  - regex-tester
+  - regex-explainer
+  - mcp
+  - model-context-platform
+platforms:
+  - linux
+  - darwin
+  - windows
+methods:
+  - tools/call
+  - tools/list
+env:
+  - name: PRO_KEY
+    description: Pro key for unlocking unlimited usage
+    required: false
+    default: PROL_AGENTPAY_DEMO
